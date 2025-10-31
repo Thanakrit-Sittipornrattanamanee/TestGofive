@@ -1,0 +1,18 @@
+# Python Environment & Cache
+/venv
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Operating System Files
+.DS_Store # macOS system files
+thumbs.db # Windows thumbnail cache
+
+# Playwright & Testing Environment
+/test-results/ # Where Playwright saves traces and screenshots
+/videos/ # If you set up automatic video recording
+/report.html # If you generate a single HTML report
+
+# IDE and Project-Specific Files
+.vscode/ # VS Code settings (optional, but recommended)
+*.log
