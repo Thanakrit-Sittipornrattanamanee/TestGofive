@@ -80,3 +80,11 @@ pytest tests/ --headed --browser=firefox
 ✅ โครงสร้าง POM ที่อ่านง่ายและขยายต่อได้
 
 🧠 Test Suite นี้พร้อมใช้งานทันที เมื่อระบบ UAT ของเว็บไซต์พร้อมสมบูรณ์
+
+## 🎥 Demonstration Video
+
+ตัวอย่างการรัน Test Case (TC-001 ถึง TC-005) สามารถดูได้จากลิงก์ด้านล่าง:
+
+▶️ [EMP-AO Registration Automation Demo (Google Drive)](https://drive.google.com/file/d/1XDqFdnAawlFPaEiaGhVuEdvMzmVmAFsw/view?usp=sharing)
+
+> วิดีโอแสดงการสาธิตการใช้งาน
